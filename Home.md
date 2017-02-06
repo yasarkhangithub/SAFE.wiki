@@ -1,4 +1,4 @@
-# SAFE: SPARQL Federation over RDF DataCubes with Access Control
+# SAFE: SPARQL Federation over RDF Data Cubes with Access Control
 
 ## Background
 Several query federation engines have been proposed for accessing public Linked Open Data sources. However, in many domains, resources are sensitive and access to these resources is tightly controlled by stakeholders; consequently, privacy is a major concern when federating queries over such datasets. In this paper, we present SAFE, a SPARQL query federation engine that enables decentralised, access to clinical information represented as RDF data cubes with access control. As SAFE is index-based approach, so we also present SAFE data summaries generation algorithm. 
